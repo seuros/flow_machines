@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.5](https://github.com/seuros/flow_machines/compare/flow_machines/v0.3.4...flow_machines/v0.3.5) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([4241492](https://github.com/seuros/flow_machines/commit/4241492f81a6fb7223b929f492e30b5dfc0740dc))
+
 ## [0.3.4](https://github.com/seuros/flow_machines/compare/flow_machines/v0.3.3...flow_machines/v0.3.4) (2026-11-16)
 
 
